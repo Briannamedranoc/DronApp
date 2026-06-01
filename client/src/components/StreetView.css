@@ -1,0 +1,112 @@
+.street-view {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 0;
+  height: 100%;
+}
+
+.street-view__head {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.35rem;
+  min-height: 3.75rem;
+}
+
+.street-view__head-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.street-view__badge {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: rgba(37, 99, 235, 0.1);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  border-radius: 6px;
+  padding: 0.15rem 0.45rem;
+  line-height: 1.3;
+}
+
+.street-view--destino .street-view__badge {
+  color: #0f766e;
+  background: rgba(15, 118, 110, 0.1);
+  border-color: rgba(15, 118, 110, 0.25);
+}
+
+.street-view__place {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text);
+  word-break: break-word;
+}
+
+.street-view__coords {
+  margin: 0;
+  font-size: 0.72rem;
+  color: var(--muted);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.street-view__frame {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface2);
+  min-height: 280px;
+  flex: 1;
+}
+
+.street-view__canvas {
+  width: 100%;
+  height: min(42vh, 360px);
+  min-height: 280px;
+}
+
+.street-view__canvas--hidden {
+  visibility: hidden;
+  height: 0;
+  min-height: 0;
+}
+
+.street-view__placeholder,
+.street-view__overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.street-view__placeholder {
+  color: var(--muted);
+  background: linear-gradient(160deg, var(--surface2), rgba(37, 99, 235, 0.06));
+}
+
+.street-view__overlay {
+  z-index: 2;
+  color: var(--muted);
+  background: rgba(248, 250, 252, 0.88);
+  pointer-events: none;
+}
+
+.street-view__overlay--warn {
+  color: #92400e;
+  background: rgba(255, 247, 237, 0.94);
+  font-weight: 600;
+}

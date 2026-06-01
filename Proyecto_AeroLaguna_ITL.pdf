@@ -1,0 +1,396 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 7 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 3980 >>
+stream
+BT /F2 18 Tf ET
+BT 1 0 0 1 52 790 Tm (Sistema web para la gestión y simulación de envíos internos con) Tj ET
+BT 1 0 0 1 52 764 Tm (drones en el Instituto Tecnológico de La Laguna) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 724 Tm (Tipo de proyecto: Ingeniería) Tj ET
+BT 1 0 0 1 52 709 Tm (Institución: Instituto Tecnológico de La Laguna) Tj ET
+BT 1 0 0 1 52 694 Tm (Producto desarrollado: Prototipo funcional de plataforma web para gestión, monitoreo y) Tj ET
+BT 1 0 0 1 52 679 Tm (simulación de envíos internos con drones) Tj ET
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 654 Tm (a\) Introducción) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 620 Tm (La transformación digital de los procesos institucionales ha impulsado el desarrollo de) Tj ET
+BT 1 0 0 1 52 605 Tm (soluciones tecnológicas orientadas a mejorar la eficiencia, la trazabilidad y la toma de) Tj ET
+BT 1 0 0 1 52 590 Tm (decisiones. En entornos como los campus universitarios, donde existen múltiples áreas) Tj ET
+BT 1 0 0 1 52 575 Tm (académicas y administrativas distribuidas en un mismo espacio geográfico, el traslado de) Tj ET
+BT 1 0 0 1 52 560 Tm (documentos, materiales ligeros y recursos de apoyo puede presentar demoras, falta de) Tj ET
+BT 1 0 0 1 52 545 Tm (seguimiento y dependencia total de procesos manuales.) Tj ET
+BT 1 0 0 1 52 520 Tm (En este contexto, el presente proyecto propone el desarrollo de un sistema web para la) Tj ET
+BT 1 0 0 1 52 505 Tm (gestión y simulación de envíos internos con drones dentro del Instituto Tecnológico de La) Tj ET
+BT 1 0 0 1 52 490 Tm (Laguna, ubicado en Torreón, Coahuila. La solución integra una plataforma con control por) Tj ET
+BT 1 0 0 1 52 475 Tm (roles, registro de solicitudes, monitoreo de entregas, administración de flota, gestión de) Tj ET
+BT 1 0 0 1 52 460 Tm (incidencias y visualización en mapa de rutas simuladas entre puntos específicos del campus.) Tj ET
+BT 1 0 0 1 52 435 Tm (El valor del proyecto no radica únicamente en representar el desplazamiento de un dron sobre) Tj ET
+BT 1 0 0 1 52 420 Tm (un mapa, sino en construir una base funcional que permita modelar un proceso logístico) Tj ET
+BT 1 0 0 1 52 405 Tm (institucional completo: desde la solicitud del envío hasta su confirmación de recepción.) Tj ET
+BT 1 0 0 1 52 390 Tm (Para ello se desarrolló una arquitectura web con frontend, backend, base de datos y reglas) Tj ET
+BT 1 0 0 1 52 375 Tm (operativas que permiten acercar la experiencia de uso a un escenario realista, pero) Tj ET
+BT 1 0 0 1 52 360 Tm (controlado y adecuado para fines académicos.) Tj ET
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 335 Tm (b\) Antecedentes) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 301 Tm (Las instituciones educativas requieren con frecuencia el traslado interno de documentación,) Tj ET
+BT 1 0 0 1 52 286 Tm (materiales didácticos, insumos administrativos y pequeños paquetes entre oficinas,) Tj ET
+BT 1 0 0 1 52 271 Tm (departamentos, laboratorios y áreas de atención. En muchos casos, dichos movimientos se) Tj ET
+BT 1 0 0 1 52 256 Tm (realizan de forma manual, lo que dificulta conocer con exactitud quién solicitó el envío, en) Tj ET
+BT 1 0 0 1 52 241 Tm (qué estado se encuentra, si ya fue entregado o si surgió alguna incidencia durante el) Tj ET
+BT 1 0 0 1 52 226 Tm (proceso.) Tj ET
+BT 1 0 0 1 52 201 Tm (De manera paralela, el avance de tecnologías como el Internet, la geolocalización, las) Tj ET
+BT 1 0 0 1 52 186 Tm (interfaces web interactivas y los sistemas de información ha facilitado la creación de) Tj ET
+BT 1 0 0 1 52 171 Tm (plataformas capaces de centralizar operaciones, automatizar flujos y ofrecer monitoreo) Tj ET
+BT 1 0 0 1 52 156 Tm (visual en tiempo real o cuasi real. En el ámbito de la logística, los drones han sido) Tj ET
+BT 1 0 0 1 52 141 Tm (estudiados y adoptados como alternativa para el transporte de objetos ligeros en trayectos) Tj ET
+BT 1 0 0 1 52 126 Tm (cortos, especialmente en escenarios donde la rapidez, la trazabilidad y la innovación tienen) Tj ET
+BT 1 0 0 1 52 111 Tm (un papel importante.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4078 >>
+stream
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 790 Tm (En el caso del Instituto Tecnológico de La Laguna, una dificultad práctica para la) Tj ET
+BT 1 0 0 1 52 775 Tm (simulación geográfica es que los mapas públicos no siempre identifican con claridad los) Tj ET
+BT 1 0 0 1 52 760 Tm (edificios internos del campus. Por esta razón, el proyecto incorpora una estrategia de) Tj ET
+BT 1 0 0 1 52 745 Tm (georreferenciación manual aproximada, asignando coordenadas específicas a puntos) Tj ET
+BT 1 0 0 1 52 730 Tm (representativos como Dirección, Sistemas, Biblioteca, Créditos complementarios, Edificio 30) Tj ET
+BT 1 0 0 1 52 715 Tm (y Explanada. Esto permite generar una simulación visual más cercana a la realidad del) Tj ET
+BT 1 0 0 1 52 700 Tm (campus, aun cuando los edificios no aparezcan etiquetados directamente en plataformas) Tj ET
+BT 1 0 0 1 52 685 Tm (cartográficas públicas.) Tj ET
+BT 1 0 0 1 52 660 Tm (Asimismo, el proyecto retoma conceptos de sistemas cliente-servidor, bases de datos) Tj ET
+BT 1 0 0 1 52 645 Tm (orientadas a documentos y mapas interactivos para construir un prototipo integral, donde) Tj ET
+BT 1 0 0 1 52 630 Tm (cada módulo aporta una parte del flujo operativo: autenticación, creación de envíos,) Tj ET
+BT 1 0 0 1 52 615 Tm (monitoreo de rutas, administración de drones y tratamiento de incidencias.) Tj ET
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 590 Tm (c\) Definición del problema de investigación o meta de ingeniería) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 556 Tm (Problema) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 525 Tm (En el Instituto Tecnológico de La Laguna no existe una plataforma digital integral para) Tj ET
+BT 1 0 0 1 52 510 Tm (modelar, registrar y dar seguimiento a envíos internos ligeros entre áreas del campus) Tj ET
+BT 1 0 0 1 52 495 Tm (mediante una lógica de operación con drones. La ausencia de una solución de este tipo limita) Tj ET
+BT 1 0 0 1 52 480 Tm (la trazabilidad de los traslados, dificulta el monitoreo del estado de cada envío y reduce) Tj ET
+BT 1 0 0 1 52 465 Tm (la posibilidad de analizar un esquema de logística institucional innovador apoyado en) Tj ET
+BT 1 0 0 1 52 450 Tm (tecnologías web y geoespaciales.) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 425 Tm (Meta de ingeniería) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 394 Tm (Diseñar e implementar un sistema web funcional que permita gestionar solicitudes de envío) Tj ET
+BT 1 0 0 1 52 379 Tm (dentro del campus, asignar rutas entre puntos previamente definidos, simular el recorrido de) Tj ET
+BT 1 0 0 1 52 364 Tm (un dron en el mapa institucional, controlar el estado de la flota, registrar incidencias y) Tj ET
+BT 1 0 0 1 52 349 Tm (evidenciar digitalmente la entrega de cada solicitud.) Tj ET
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 324 Tm (d\) Justificación) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 290 Tm (Este proyecto se justifica desde una perspectiva académica, tecnológica y operativa. En el) Tj ET
+BT 1 0 0 1 52 275 Tm (plano académico, permite integrar conocimientos de desarrollo web, diseño de interfaces,) Tj ET
+BT 1 0 0 1 52 260 Tm (bases de datos, lógica de negocio, autenticación, geolocalización y simulación computacional) Tj ET
+BT 1 0 0 1 52 245 Tm (en un solo producto funcional. En el plano tecnológico, demuestra la viabilidad de crear una) Tj ET
+BT 1 0 0 1 52 230 Tm (plataforma modular que sirva como base para futuras mejoras relacionadas con logística) Tj ET
+BT 1 0 0 1 52 215 Tm (autónoma, monitoreo institucional y automatización de servicios internos.) Tj ET
+BT 1 0 0 1 52 190 Tm (Desde el punto de vista operativo, la propuesta ofrece beneficios claros: centraliza la) Tj ET
+BT 1 0 0 1 52 175 Tm (información de los envíos, identifica responsables según rol, muestra el estado de cada) Tj ET
+BT 1 0 0 1 52 160 Tm (solicitud, registra incidencias, y brinda una representación visual del trayecto del dron) Tj ET
+BT 1 0 0 1 52 145 Tm (entre edificios del campus. Esto resulta especialmente útil para presentar de manera) Tj ET
+BT 1 0 0 1 52 130 Tm (comprensible cómo podría funcionar un sistema de reparto interno en un entorno) Tj ET
+BT 1 0 0 1 52 115 Tm (universitario.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 4129 >>
+stream
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 790 Tm (También se justifica por su cercanía al contexto real del Instituto Tecnológico de La) Tj ET
+BT 1 0 0 1 52 775 Tm (Laguna. En lugar de utilizar ubicaciones genéricas, el sistema trabaja con puntos del propio) Tj ET
+BT 1 0 0 1 52 760 Tm (campus definidos por la autora de acuerdo con referencias visuales del mapa. Esto mejora la) Tj ET
+BT 1 0 0 1 52 745 Tm (pertinencia del prototipo y fortalece su valor como proyecto aplicado, ya que la simulación) Tj ET
+BT 1 0 0 1 52 730 Tm (se relaciona directamente con espacios reconocibles dentro de la institución.) Tj ET
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 705 Tm (e\) Objetivos) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 671 Tm (Objetivo general) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 640 Tm (Desarrollar un sistema web para la gestión y simulación de envíos internos con drones en el) Tj ET
+BT 1 0 0 1 52 625 Tm (Instituto Tecnológico de La Laguna, que permita registrar solicitudes, monitorear rutas) Tj ET
+BT 1 0 0 1 52 610 Tm (entre puntos del campus, administrar la flota y controlar el ciclo completo de entrega.) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 585 Tm (Objetivos específicos) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 554 Tm (- Diseñar una arquitectura cliente-servidor para separar la interfaz de usuario, la) Tj ET
+BT 1 0 0 1 52 539 Tm (lógica de negocio y la persistencia de datos.) Tj ET
+BT 1 0 0 1 52 524 Tm (- Implementar autenticación con control de acceso por roles para estudiantes,) Tj ET
+BT 1 0 0 1 52 509 Tm (docentes, dirección, operador, sistemas y administración.) Tj ET
+BT 1 0 0 1 52 494 Tm (- Desarrollar un módulo de creación y consulta de envíos con validaciones de origen,) Tj ET
+BT 1 0 0 1 52 479 Tm (destino, peso, prioridad y estado.) Tj ET
+BT 1 0 0 1 52 464 Tm (- Integrar un mapa interactivo del campus con estaciones configuradas manualmente) Tj ET
+BT 1 0 0 1 52 449 Tm (para representar ubicaciones aproximadas reales del Instituto Tecnológico de La) Tj ET
+BT 1 0 0 1 52 434 Tm (Laguna.) Tj ET
+BT 1 0 0 1 52 419 Tm (- Simular el desplazamiento de un dron entre origen y destino mediante interpolación) Tj ET
+BT 1 0 0 1 52 404 Tm (de coordenadas y seguimiento visual del progreso.) Tj ET
+BT 1 0 0 1 52 389 Tm (- Incorporar un módulo de administración de drones para controlar disponibilidad,) Tj ET
+BT 1 0 0 1 52 374 Tm (batería, carga y asignación de envíos.) Tj ET
+BT 1 0 0 1 52 359 Tm (- Registrar incidencias operativas y técnicas derivadas de eventos como falta de) Tj ET
+BT 1 0 0 1 52 344 Tm (drones disponibles o batería baja.) Tj ET
+BT 1 0 0 1 52 329 Tm (- Permitir la confirmación digital de recepción para generar evidencia del cierre) Tj ET
+BT 1 0 0 1 52 314 Tm (del proceso de entrega.) Tj ET
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 289 Tm (f\) Metodología) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 255 Tm (La metodología seguida para el desarrollo del proyecto fue de tipo aplicada, incremental y) Tj ET
+BT 1 0 0 1 52 240 Tm (orientada a prototipos. Primero se identificó el problema de logística interna dentro del) Tj ET
+BT 1 0 0 1 52 225 Tm (campus y se definieron los actores principales que interactuarían con la plataforma. A) Tj ET
+BT 1 0 0 1 52 210 Tm (partir de ello se delimitaron los casos de uso esenciales: iniciar sesión, crear) Tj ET
+BT 1 0 0 1 52 195 Tm (solicitudes, revisar historial, preparar pedidos, iniciar rutas, monitorear el vuelo,) Tj ET
+BT 1 0 0 1 52 180 Tm (gestionar incidencias y administrar estaciones, usuarios y drones.) Tj ET
+BT 1 0 0 1 52 155 Tm (Posteriormente se estableció la arquitectura tecnológica del sistema. Para el frontend se) Tj ET
+BT 1 0 0 1 52 140 Tm (utilizó React con Vite, permitiendo construir una interfaz dinámica y modular. Para el) Tj ET
+BT 1 0 0 1 52 125 Tm (backend se empleó Node.js con Express, encargado de la exposición de la API REST, la) Tj ET
+BT 1 0 0 1 52 110 Tm (validación de reglas de negocio y la coordinación de la simulación. La persistencia se) Tj ET
+BT 1 0 0 1 52 95 Tm (resolvió con MongoDB y Mongoose, debido a su flexibilidad para modelar usuarios, envíos,) Tj ET
+BT 1 0 0 1 52 80 Tm (drones, incidencias, sesiones y configuraciones de estaciones.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 3895 >>
+stream
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 790 Tm (En una fase posterior se definieron los datos del campus. Dado que los edificios internos no) Tj ET
+BT 1 0 0 1 52 775 Tm (aparecen siempre identificados con detalle en servicios cartográficos públicos, se) Tj ET
+BT 1 0 0 1 52 760 Tm (seleccionaron manualmente coordenadas aproximadas para seis puntos estratégicos del) Tj ET
+BT 1 0 0 1 52 745 Tm (Instituto Tecnológico de La Laguna. Dichas coordenadas se integraron al sistema como) Tj ET
+BT 1 0 0 1 52 730 Tm (estaciones fijas del mapa.) Tj ET
+BT 1 0 0 1 52 705 Tm (La simulación del vuelo se implementó calculando posiciones intermedias entre el punto de) Tj ET
+BT 1 0 0 1 52 690 Tm (origen y el de destino con base en el tiempo transcurrido desde el inicio de la ruta. De) Tj ET
+BT 1 0 0 1 52 675 Tm (esta manera, el sistema puede representar visualmente el avance del dron sin requerir un) Tj ET
+BT 1 0 0 1 52 660 Tm (dron físico. Finalmente, se realizaron pruebas funcionales del flujo completo mediante) Tj ET
+BT 1 0 0 1 52 645 Tm (usuarios de demostración, rutas simuladas y revisión de estados, incidencias y) Tj ET
+BT 1 0 0 1 52 630 Tm (confirmaciones de entrega.) Tj ET
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 605 Tm (g\) Hipótesis) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 571 Tm (No aplica de forma estricta, ya que el presente trabajo corresponde a un proyecto de) Tj ET
+BT 1 0 0 1 52 556 Tm (ingeniería y no a un proyecto de ciencias experimentales. Sin embargo, como supuesto de) Tj ET
+BT 1 0 0 1 52 541 Tm (diseño se plantea que una plataforma web con simulación geográfica, control por roles y) Tj ET
+BT 1 0 0 1 52 526 Tm (seguimiento de estados puede representar de manera funcional y comprensible un proceso de) Tj ET
+BT 1 0 0 1 52 511 Tm (logística interna con drones dentro del campus del Instituto Tecnológico de La Laguna.) Tj ET
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 486 Tm (h\) Ejecución y construcción) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 452 Tm (La construcción del sistema se organizó en módulos.) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 427 Tm (1. Arquitectura general.) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 406 Tm (Se desarrolló una aplicación web compuesta por un cliente en React y un servidor en Express.) Tj ET
+BT 1 0 0 1 52 391 Tm (El frontend se encarga de la navegación, formularios, tablas, monitoreo y visualización del) Tj ET
+BT 1 0 0 1 52 376 Tm (mapa. El backend procesa las solicitudes, valida datos, persiste la información y calcula la) Tj ET
+BT 1 0 0 1 52 361 Tm (simulación del dron.) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 336 Tm (2. Módulo de autenticación y sesiones.) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 315 Tm (Se implementó un sistema de autenticación con inicio de sesión, sesión persistente y control) Tj ET
+BT 1 0 0 1 52 300 Tm (de acceso basado en roles. Esto permite que cada tipo de usuario visualice únicamente las) Tj ET
+BT 1 0 0 1 52 285 Tm (funciones que le corresponden.) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 260 Tm (3. Módulo de envíos.) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 239 Tm (El sistema permite crear solicitudes con origen, destino, descripción del paquete, peso,) Tj ET
+BT 1 0 0 1 52 224 Tm (prioridad, área remitente y programación opcional. Los estados del envío siguen una) Tj ET
+BT 1 0 0 1 52 209 Tm (secuencia controlada que impide saltos inválidos y permite distinguir entre pedido) Tj ET
+BT 1 0 0 1 52 194 Tm (solicitado, preparado, en ruta, entregado o no enviado.) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 169 Tm (4. Módulo de monitoreo.) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 148 Tm (Se desarrolló una pantalla de monitoreo que consulta periódicamente la información de) Tj ET
+BT 1 0 0 1 52 133 Tm (envíos, incidencias y posición del dron. El usuario puede seleccionar una entrega y) Tj ET
+BT 1 0 0 1 52 118 Tm (visualizar su ruta, progreso y etapa dentro del proceso logístico.) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 93 Tm (5. Módulo de simulación de vuelo.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 3589 >>
+stream
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 790 Tm (La simulación utiliza interpolación lineal entre coordenadas de origen y destino. Cuando un) Tj ET
+BT 1 0 0 1 52 775 Tm (envío entra en estado "en ruta", el sistema asigna un dron disponible y calcula su avance de) Tj ET
+BT 1 0 0 1 52 760 Tm (forma temporal. La duración de simulación configurada por defecto es de 90 segundos por) Tj ET
+BT 1 0 0 1 52 745 Tm (trayecto.) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 720 Tm (6. Módulo de flota.) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 699 Tm (Se configuró una flota inicial de tres drones de demostración. El sistema selecciona) Tj ET
+BT 1 0 0 1 52 684 Tm (automáticamente una unidad disponible con batería suficiente, actualiza su estado mientras) Tj ET
+BT 1 0 0 1 52 669 Tm (se encuentra en operación y descuenta batería al finalizar la entrega.) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 644 Tm (7. Módulo de incidencias.) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 623 Tm (Se incorporó la posibilidad de registrar incidencias manuales y automáticas. Por ejemplo, si) Tj ET
+BT 1 0 0 1 52 608 Tm (no hay drones disponibles o una unidad inicia con batería baja, el sistema genera un) Tj ET
+BT 1 0 0 1 52 593 Tm (registro asociado al envío.) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 568 Tm (8. Módulo geográfico del campus.) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 547 Tm (Se definieron seis estaciones con coordenadas aproximadas del Instituto Tecnológico de La) Tj ET
+BT 1 0 0 1 52 532 Tm (Laguna:) Tj ET
+BT 1 0 0 1 52 507 Tm (- Dirección: 25.535284, -103.434889) Tj ET
+BT 1 0 0 1 52 492 Tm (- Sistemas \(Ed. 19\): 25.533290, -103.436044) Tj ET
+BT 1 0 0 1 52 477 Tm (- Biblioteca: 25.529266, -103.436096) Tj ET
+BT 1 0 0 1 52 462 Tm (- Créditos complementarios: 25.530027, -103.435825) Tj ET
+BT 1 0 0 1 52 447 Tm (- Edificio 30: 25.532824, -103.436841) Tj ET
+BT 1 0 0 1 52 432 Tm (- Explanada: 25.535141, -103.435321) Tj ET
+BT 1 0 0 1 52 407 Tm (Estas estaciones se muestran en un mapa interactivo y sirven como referencia para generar) Tj ET
+BT 1 0 0 1 52 392 Tm (rutas simuladas dentro de la zona operativa del campus.) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 367 Tm (9. Datos semilla para demostración.) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 346 Tm (El sistema incluye usuarios de prueba por rol, estaciones habilitadas y drones precargados.) Tj ET
+BT 1 0 0 1 52 331 Tm (Esto facilita la validación funcional del proyecto y la preparación de demostraciones) Tj ET
+BT 1 0 0 1 52 316 Tm (académicas.) Tj ET
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 291 Tm (i\) Resultados) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 257 Tm (Como resultado principal se obtuvo un prototipo funcional de software que integra en una) Tj ET
+BT 1 0 0 1 52 242 Tm (misma plataforma los procesos esenciales de un sistema de logística interna con drones para) Tj ET
+BT 1 0 0 1 52 227 Tm (el campus del Instituto Tecnológico de La Laguna.) Tj ET
+BT 1 0 0 1 52 202 Tm (Los resultados funcionales más relevantes son los siguientes:) Tj ET
+BT 1 0 0 1 52 177 Tm (- Se implementó una interfaz web con acceso diferenciado por roles institucionales.) Tj ET
+BT 1 0 0 1 52 162 Tm (- Se construyó una API para gestionar autenticación, estaciones, envíos, usuarios,) Tj ET
+BT 1 0 0 1 52 147 Tm (drones e incidencias.) Tj ET
+BT 1 0 0 1 52 132 Tm (- Se logró representar en un mapa interactivo del campus seis puntos seleccionados) Tj ET
+BT 1 0 0 1 52 117 Tm (manualmente por su relevancia dentro de la institución.) Tj ET
+BT 1 0 0 1 52 102 Tm (- Se implementó la simulación visual de rutas entre estaciones, mostrando el) Tj ET
+BT 1 0 0 1 52 87 Tm (progreso del dron y el estado del pedido.) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 4275 >>
+stream
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 790 Tm (- Se integró un flujo completo de envío: solicitud, preparación, inicio de ruta,) Tj ET
+BT 1 0 0 1 52 775 Tm (entrega y confirmación de recepción.) Tj ET
+BT 1 0 0 1 52 760 Tm (- Se incorporó administración de flota con asignación automática de dron disponible) Tj ET
+BT 1 0 0 1 52 745 Tm (y control básico de batería.) Tj ET
+BT 1 0 0 1 52 730 Tm (- Se desarrolló un mecanismo de registro de incidencias tanto manual como) Tj ET
+BT 1 0 0 1 52 715 Tm (automático.) Tj ET
+BT 1 0 0 1 52 700 Tm (- Se generó evidencia digital de entrega mediante confirmación del receptor.) Tj ET
+BT 1 0 0 1 52 675 Tm (Adicionalmente, el sistema cuenta con restricciones de operación que fortalecen la) Tj ET
+BT 1 0 0 1 52 660 Tm (coherencia del prototipo, como el peso máximo permitido de 2 kg por envío, la validación de) Tj ET
+BT 1 0 0 1 52 645 Tm (estaciones activas, la prevención de avances inválidos en los estados y la separación de) Tj ET
+BT 1 0 0 1 52 630 Tm (privilegios según el rol de cada usuario.) Tj ET
+BT 1 0 0 1 52 605 Tm (Es importante señalar que, con base en la evidencia disponible en el repositorio, los) Tj ET
+BT 1 0 0 1 52 590 Tm (resultados documentados son principalmente funcionales. Es decir, se puede demostrar que el) Tj ET
+BT 1 0 0 1 52 575 Tm (sistema opera y cubre el flujo planteado, pero no se incluyen en el proyecto métricas) Tj ET
+BT 1 0 0 1 52 560 Tm (formales de rendimiento, ensayos comparativos ni una batería documentada de pruebas) Tj ET
+BT 1 0 0 1 52 545 Tm (automatizadas. Por ello, los resultados se presentan en términos de implementación lograda y) Tj ET
+BT 1 0 0 1 52 530 Tm (capacidades operativas del prototipo.) Tj ET
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 505 Tm (j\) Conclusiones) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 471 Tm (El proyecto demuestra que es posible desarrollar una plataforma web capaz de modelar de) Tj ET
+BT 1 0 0 1 52 456 Tm (forma clara y funcional un proceso de envíos internos con drones en un entorno) Tj ET
+BT 1 0 0 1 52 441 Tm (universitario. La solución construida integra autenticación, control por roles, lógica de) Tj ET
+BT 1 0 0 1 52 426 Tm (negocio, persistencia de datos, georreferenciación del campus, monitoreo visual y gestión) Tj ET
+BT 1 0 0 1 52 411 Tm (básica de flota, lo que la convierte en un prototipo sólido para fines académicos y de) Tj ET
+BT 1 0 0 1 52 396 Tm (demostración.) Tj ET
+BT 1 0 0 1 52 371 Tm (Uno de los aportes más importantes del trabajo es la adaptación del sistema al contexto real) Tj ET
+BT 1 0 0 1 52 356 Tm (del Instituto Tecnológico de La Laguna. La selección manual de coordenadas aproximadas para) Tj ET
+BT 1 0 0 1 52 341 Tm (edificios y zonas del campus permite que la simulación sea reconocible y pertinente, aun) Tj ET
+BT 1 0 0 1 52 326 Tm (cuando los mapas públicos no presenten etiquetas detalladas de cada edificio. Esto fortalece) Tj ET
+BT 1 0 0 1 52 311 Tm (la relación entre el desarrollo tecnológico y la realidad institucional donde se aplica.) Tj ET
+BT 1 0 0 1 52 286 Tm (También se concluye que la arquitectura elegida facilita la escalabilidad del proyecto. Al) Tj ET
+BT 1 0 0 1 52 271 Tm (separar frontend, backend y base de datos, el sistema puede evolucionar en futuras etapas) Tj ET
+BT 1 0 0 1 52 256 Tm (para incluir optimización de rutas, métricas de desempeño, integración con dispositivos) Tj ET
+BT 1 0 0 1 52 241 Tm (físicos, notificaciones en tiempo real, paneles analíticos o validaciones más avanzadas.) Tj ET
+BT 1 0 0 1 52 216 Tm (Finalmente, el proyecto cumple con su propósito de ingeniería al traducir una necesidad) Tj ET
+BT 1 0 0 1 52 201 Tm (institucional en una solución tecnológica funcional, demostrando competencias en análisis,) Tj ET
+BT 1 0 0 1 52 186 Tm (diseño, construcción e integración de software aplicado a un problema concreto del entorno) Tj ET
+BT 1 0 0 1 52 171 Tm (educativo.) Tj ET
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 146 Tm (k\) Referencias bibliográficas) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 112 Tm (- Docker Inc. \(2026\). *Docker Compose documentation*. Recuperado de) Tj ET
+BT 1 0 0 1 52 97 Tm (https://docs.docker.com/compose/) Tj ET
+BT 1 0 0 1 52 82 Tm (- Express.js. \(2026\). *Express - Node.js web application framework*. Recuperado de) Tj ET
+BT 1 0 0 1 52 67 Tm (https://expressjs.com/) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 956 >>
+stream
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 790 Tm (- Leaflet. \(2026\). *Leaflet documentation*. Recuperado de https://leafletjs.com/) Tj ET
+BT 1 0 0 1 52 775 Tm (- MongoDB, Inc. \(2026\). *MongoDB documentation*. Recuperado de) Tj ET
+BT 1 0 0 1 52 760 Tm (https://www.mongodb.com/docs/) Tj ET
+BT 1 0 0 1 52 745 Tm (- Mongoose. \(2026\). *Mongoose ODM documentation*. Recuperado de) Tj ET
+BT 1 0 0 1 52 730 Tm (https://mongoosejs.com/docs/) Tj ET
+BT 1 0 0 1 52 715 Tm (- OpenStreetMap contributors. \(2026\). *OpenStreetMap*. Recuperado de) Tj ET
+BT 1 0 0 1 52 700 Tm (https://www.openstreetmap.org/) Tj ET
+BT 1 0 0 1 52 685 Tm (- React. \(2026\). *React documentation*. Recuperado de https://react.dev/) Tj ET
+BT 1 0 0 1 52 670 Tm (- React Leaflet. \(2026\). *React Leaflet documentation*. Recuperado de) Tj ET
+BT 1 0 0 1 52 655 Tm (https://react-leaflet.js.org/) Tj ET
+BT 1 0 0 1 52 640 Tm (- Vite. \(2026\). *Vite guide*. Recuperado de https://vite.dev/guide/) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000162 00000 n 
+0000000259 00000 n 
+0000000361 00000 n 
+0000004393 00000 n 
+0000004529 00000 n 
+0000008659 00000 n 
+0000008795 00000 n 
+0000012976 00000 n 
+0000013113 00000 n 
+0000017061 00000 n 
+0000017199 00000 n 
+0000020841 00000 n 
+0000020979 00000 n 
+0000025307 00000 n 
+0000025445 00000 n 
+0000026453 00000 n 
+trailer
+<< /Size 19 /Root 1 0 R >>
+startxref
+26591
+%%EOF

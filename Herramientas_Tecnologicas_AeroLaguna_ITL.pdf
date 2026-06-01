@@ -1,0 +1,1240 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 6 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 4862 >>
+stream
+BT /F2 18 Tf ET
+BT 1 0 0 1 52 790 Tm (Herramientas y tecnologías del sistema Aero-Laguna Drones) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 760 Tm (Instituto Tecnológico de La Laguna) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 739 Tm (Proyecto de ingeniería ? Plataforma web para gestión y simulación de envíos internos con) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 722 Tm (drones) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 701 Tm (Autora: Brianna Medrano) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 686 Tm (Fecha de elaboración: 2026) Tj ET
+0.82 G 1 w
+52 671 m 543 671 l S
+0 G
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 653 Tm (1. Resumen ejecutivo) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 629 Tm (El sistema Aero-Laguna Drones es una aplicación web de arquitectura cliente-servidor) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 614 Tm (desarrollada para el campus del ITL. Permite solicitar envíos entre edificios, dar) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 599 Tm (seguimiento al recorrido simulado de un dron, registrar evidencia fotográfica de recogida y) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 584 Tm (entrega, y administrar roles \(estudiante, docente, dirección, operador, sistemas y) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 569 Tm (administrador\).) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 554 Tm (Este documento describe de forma ordenada todas las herramientas, lenguajes, frameworks y) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 539 Tm (servicios utilizados en el desarrollo, con el fin de cumplir el requisito académico de) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 524 Tm (documentar la metodología tecnológica del proyecto.) Tj ET
+0.82 G 1 w
+52 509 m 543 509 l S
+0 G
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 491 Tm (2. Arquitectura del sistema) Tj ET
+0.93 0.95 0.99 rg
+52 435 491 32 re f
+0 g
+0.88 G 1 w
+52 435 m 543 435 l S
+0 G
+0.88 G 1 w
+52 467 m 543 467 l S
+0 G
+BT /F2 9 Tf ET
+BT 1 0 0 1 52 454 Tm (Capa) Tj ET
+BT 1 0 0 1 167 454 Tm (Responsabilidad) Tj ET
+BT 1 0 0 1 346 454 Tm (Ubicación en el) Tj ET
+BT 1 0 0 1 346 442 Tm (proyecto) Tj ET
+0.88 G 1 w
+52 401 m 543 401 l S
+0 G
+0.88 G 1 w
+52 433 m 543 433 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 420 Tm (Interfaz de usuario) Tj ET
+BT 1 0 0 1 167 420 Tm (Pantallas, mapas, formularios, menú) Tj ET
+BT 1 0 0 1 167 408 Tm (lateral) Tj ET
+BT 1 0 0 1 346 420 Tm (Carpeta `client/`) Tj ET
+0.88 G 1 w
+52 367 m 543 367 l S
+0 G
+0.88 G 1 w
+52 399 m 543 399 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 386 Tm (API REST) Tj ET
+BT 1 0 0 1 167 386 Tm (Reglas de negocio, autenticación,) Tj ET
+BT 1 0 0 1 167 374 Tm (envíos, fotos) Tj ET
+BT 1 0 0 1 346 386 Tm (Carpeta `server/`) Tj ET
+0.88 G 1 w
+52 333 m 543 333 l S
+0 G
+0.88 G 1 w
+52 365 m 543 365 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 352 Tm (Base de datos) Tj ET
+BT 1 0 0 1 167 352 Tm (Persistencia de usuarios, pedidos,) Tj ET
+BT 1 0 0 1 167 340 Tm (drones, sesiones) Tj ET
+BT 1 0 0 1 346 352 Tm (MongoDB) Tj ET
+0.88 G 1 w
+52 311 m 543 311 l S
+0 G
+0.88 G 1 w
+52 331 m 543 331 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 318 Tm (Servicios externos) Tj ET
+BT 1 0 0 1 167 318 Tm (Mapas, rutas y Street View) Tj ET
+BT 1 0 0 1 346 318 Tm (Google Maps Platform) Tj ET
+0.88 G 1 w
+52 277 m 543 277 l S
+0 G
+0.88 G 1 w
+52 309 m 543 309 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 296 Tm (Almacenamiento de) Tj ET
+BT 1 0 0 1 52 284 Tm (archivos) Tj ET
+BT 1 0 0 1 167 296 Tm (Fotos de recogida y entrega) Tj ET
+BT 1 0 0 1 346 296 Tm (`server/uploads/`) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 269 Tm (Flujo de comunicación en desarrollo:) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 248 Tm (El navegador carga la aplicación React servida por Vite \(puerto 5173\). Las peticiones a) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 233 Tm (`/api` y `/uploads` se redirigen al servidor Express \(puerto 5002\), que consulta MongoDB y,) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 218 Tm (cuando aplica, guarda imágenes en disco.) Tj ET
+0.82 G 1 w
+52 203 m 543 203 l S
+0 G
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 185 Tm (3. Lenguajes y tecnologías base) Tj ET
+0.93 0.95 0.99 rg
+52 141 491 20 re f
+0 g
+0.88 G 1 w
+52 141 m 543 141 l S
+0 G
+0.88 G 1 w
+52 161 m 543 161 l S
+0 G
+BT /F2 9 Tf ET
+BT 1 0 0 1 52 148 Tm (Elemento) Tj ET
+BT 1 0 0 1 109 148 Tm (Versión / tipo) Tj ET
+BT 1 0 0 1 229 148 Tm (Función en el proyecto) Tj ET
+0.88 G 1 w
+52 119 m 543 119 l S
+0 G
+0.88 G 1 w
+52 139 m 543 139 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 126 Tm (JavaScript) Tj ET
+BT 1 0 0 1 109 126 Tm (ES Modules \(ESM\)) Tj ET
+BT 1 0 0 1 229 126 Tm (Lenguaje principal del frontend y backend) Tj ET
+0.88 G 1 w
+52 97 m 543 97 l S
+0 G
+0.88 G 1 w
+52 117 m 543 117 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 104 Tm (JSX) Tj ET
+BT 1 0 0 1 109 104 Tm (Extensión de JavaScript) Tj ET
+BT 1 0 0 1 229 104 Tm (Componentes de interfaz en React) Tj ET
+0.88 G 1 w
+52 75 m 543 75 l S
+0 G
+0.88 G 1 w
+52 95 m 543 95 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 82 Tm (HTML5) Tj ET
+BT 1 0 0 1 109 82 Tm (Estándar web) Tj ET
+BT 1 0 0 1 229 82 Tm (Plantilla base \(`client/index.html`\)) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 5194 >>
+stream
+0.88 G 1 w
+52 758 m 543 758 l S
+0 G
+0.88 G 1 w
+52 790 m 543 790 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 777 Tm (CSS3) Tj ET
+BT 1 0 0 1 109 777 Tm (Hojas de estilo) Tj ET
+BT 1 0 0 1 229 777 Tm (Diseño responsivo, panel lateral, tablas y) Tj ET
+BT 1 0 0 1 229 765 Tm (mapas) Tj ET
+0.88 G 1 w
+52 736 m 543 736 l S
+0 G
+0.88 G 1 w
+52 756 m 543 756 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 743 Tm (Node.js) Tj ET
+BT 1 0 0 1 109 743 Tm (Entorno de ejecución) Tj ET
+BT 1 0 0 1 229 743 Tm (Servidor API y herramientas npm) Tj ET
+0.82 G 1 w
+52 728 m 543 728 l S
+0 G
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 710 Tm (4. Herramientas de desarrollo y gestión) Tj ET
+0.93 0.95 0.99 rg
+52 666 491 20 re f
+0 g
+0.88 G 1 w
+52 666 m 543 666 l S
+0 G
+0.88 G 1 w
+52 686 m 543 686 l S
+0 G
+BT /F2 9 Tf ET
+BT 1 0 0 1 52 673 Tm (Herramienta) Tj ET
+BT 1 0 0 1 167 673 Tm (Uso en Aero-Laguna) Tj ET
+0.88 G 1 w
+52 632 m 543 632 l S
+0 G
+0.88 G 1 w
+52 664 m 543 664 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 651 Tm (npm) Tj ET
+BT 1 0 0 1 167 651 Tm (Gestión de dependencias e instalación de) Tj ET
+BT 1 0 0 1 167 639 Tm (paquetes) Tj ET
+0.88 G 1 w
+52 598 m 543 598 l S
+0 G
+0.88 G 1 w
+52 630 m 543 630 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 617 Tm (package.json) Tj ET
+BT 1 0 0 1 167 617 Tm (Scripts: `dev`, `bootstrap`, `mongo:up`,) Tj ET
+BT 1 0 0 1 167 605 Tm (`start:dev`) Tj ET
+0.88 G 1 w
+52 576 m 543 576 l S
+0 G
+0.88 G 1 w
+52 596 m 543 596 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 583 Tm (Concurrently) Tj ET
+BT 1 0 0 1 167 583 Tm (Ejecutar API y cliente web simultáneamente) Tj ET
+0.88 G 1 w
+52 542 m 543 542 l S
+0 G
+0.88 G 1 w
+52 574 m 543 574 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 561 Tm (dotenv) Tj ET
+BT 1 0 0 1 167 561 Tm (Variables de entorno \(MongoDB, puertos,) Tj ET
+BT 1 0 0 1 167 549 Tm (claves API\)) Tj ET
+0.88 G 1 w
+52 520 m 543 520 l S
+0 G
+0.88 G 1 w
+52 540 m 543 540 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 527 Tm (Git) Tj ET
+BT 1 0 0 1 167 527 Tm (Control de versiones del código fuente) Tj ET
+0.88 G 1 w
+52 486 m 543 486 l S
+0 G
+0.88 G 1 w
+52 518 m 543 518 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 505 Tm (Docker Desktop) Tj ET
+BT 1 0 0 1 167 505 Tm (Contenedor MongoDB local) Tj ET
+BT 1 0 0 1 167 493 Tm (\(`docker-compose.yml`\)) Tj ET
+0.88 G 1 w
+52 452 m 543 452 l S
+0 G
+0.88 G 1 w
+52 484 m 543 484 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 471 Tm (Docker Compose) Tj ET
+BT 1 0 0 1 167 471 Tm (Orquestación del servicio `mongo:7` en) Tj ET
+BT 1 0 0 1 167 459 Tm (puerto 27017) Tj ET
+0.88 G 1 w
+52 418 m 543 418 l S
+0 G
+0.88 G 1 w
+52 450 m 543 450 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 437 Tm (Editor / IDE) Tj ET
+BT 1 0 0 1 167 437 Tm (Cursor \(compatible con VS Code\) para) Tj ET
+BT 1 0 0 1 167 425 Tm (programar y depurar) Tj ET
+0.88 G 1 w
+52 384 m 543 384 l S
+0 G
+0.88 G 1 w
+52 416 m 543 416 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 403 Tm (Terminal \(macOS / zsh\)) Tj ET
+BT 1 0 0 1 167 403 Tm (Ejecución de servidores y comandos del) Tj ET
+BT 1 0 0 1 167 391 Tm (proyecto) Tj ET
+0.82 G 1 w
+52 376 m 543 376 l S
+0 G
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 358 Tm (5. Frontend \(cliente web\)) Tj ET
+0.93 0.95 0.99 rg
+52 314 491 20 re f
+0 g
+0.88 G 1 w
+52 314 m 543 314 l S
+0 G
+0.88 G 1 w
+52 334 m 543 334 l S
+0 G
+BT /F2 9 Tf ET
+BT 1 0 0 1 52 321 Tm (Tecnología) Tj ET
+BT 1 0 0 1 158 321 Tm (Versión) Tj ET
+BT 1 0 0 1 205 321 Tm (Descripción) Tj ET
+0.88 G 1 w
+52 280 m 543 280 l S
+0 G
+0.88 G 1 w
+52 312 m 543 312 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 299 Tm (React) Tj ET
+BT 1 0 0 1 158 299 Tm (18.3) Tj ET
+BT 1 0 0 1 205 299 Tm (Biblioteca para construir la interfaz por) Tj ET
+BT 1 0 0 1 205 287 Tm (componentes) Tj ET
+0.88 G 1 w
+52 246 m 543 246 l S
+0 G
+0.88 G 1 w
+52 278 m 543 278 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 265 Tm (React DOM) Tj ET
+BT 1 0 0 1 158 265 Tm (18.3) Tj ET
+BT 1 0 0 1 205 265 Tm (Renderizado de la aplicación en el) Tj ET
+BT 1 0 0 1 205 253 Tm (navegador) Tj ET
+0.88 G 1 w
+52 212 m 543 212 l S
+0 G
+0.88 G 1 w
+52 244 m 543 244 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 231 Tm (React Router DOM) Tj ET
+BT 1 0 0 1 158 231 Tm (6.28) Tj ET
+BT 1 0 0 1 205 231 Tm (Navegación entre rutas \(`/inicio`,) Tj ET
+BT 1 0 0 1 205 219 Tm (`/operador`, `/monitoreo`, etc.\)) Tj ET
+0.88 G 1 w
+52 178 m 543 178 l S
+0 G
+0.88 G 1 w
+52 210 m 543 210 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 197 Tm (Vite) Tj ET
+BT 1 0 0 1 158 197 Tm (5.4) Tj ET
+BT 1 0 0 1 205 197 Tm (Servidor de desarrollo, empaquetado y) Tj ET
+BT 1 0 0 1 205 185 Tm (recarga en caliente) Tj ET
+0.88 G 1 w
+52 156 m 543 156 l S
+0 G
+0.88 G 1 w
+52 176 m 543 176 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 163 Tm (@vitejs/plugin-react) Tj ET
+BT 1 0 0 1 158 163 Tm (4.3) Tj ET
+BT 1 0 0 1 205 163 Tm (Soporte JSX y Hot Module Replacement) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 148 Tm (5.1 Mapas y geolocalización) Tj ET
+0.93 0.95 0.99 rg
+52 107 491 20 re f
+0 g
+0.88 G 1 w
+52 107 m 543 107 l S
+0 G
+0.88 G 1 w
+52 127 m 543 127 l S
+0 G
+BT /F2 9 Tf ET
+BT 1 0 0 1 52 114 Tm (Tecnología) Tj ET
+BT 1 0 0 1 177 114 Tm (Función) Tj ET
+0.88 G 1 w
+52 73 m 543 73 l S
+0 G
+0.88 G 1 w
+52 105 m 543 105 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 92 Tm (Google Maps JavaScript) Tj ET
+BT 1 0 0 1 52 80 Tm (API) Tj ET
+BT 1 0 0 1 177 92 Tm (Mapa principal, marcadores y) Tj ET
+BT 1 0 0 1 177 80 Tm (visualización del campus) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 5465 >>
+stream
+0.88 G 1 w
+52 758 m 543 758 l S
+0 G
+0.88 G 1 w
+52 790 m 543 790 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 777 Tm (Google Directions API) Tj ET
+BT 1 0 0 1 177 777 Tm (Trazado de ruta entre origen) Tj ET
+BT 1 0 0 1 177 765 Tm (y destino) Tj ET
+0.88 G 1 w
+52 724 m 543 724 l S
+0 G
+0.88 G 1 w
+52 756 m 543 756 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 743 Tm (Google Geocoding \(lógica) Tj ET
+BT 1 0 0 1 52 731 Tm (del cliente\)) Tj ET
+BT 1 0 0 1 177 743 Tm (Ubicación de direcciones con) Tj ET
+BT 1 0 0 1 177 731 Tm (respaldo local) Tj ET
+0.88 G 1 w
+52 690 m 543 690 l S
+0 G
+0.88 G 1 w
+52 722 m 543 722 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 709 Tm (Google Street View) Tj ET
+BT 1 0 0 1 177 709 Tm (Vista panorámica en puntos) Tj ET
+BT 1 0 0 1 177 697 Tm (de recogida y entrega) Tj ET
+0.88 G 1 w
+52 656 m 543 656 l S
+0 G
+0.88 G 1 w
+52 688 m 543 688 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 675 Tm (Leaflet) Tj ET
+BT 1 0 0 1 177 675 Tm (1.9) Tj ET
+BT 1 0 0 1 322 675 Tm (Mapa alternativo con teselas) Tj ET
+BT 1 0 0 1 322 663 Tm (OpenStreetMap) Tj ET
+0.88 G 1 w
+52 622 m 543 622 l S
+0 G
+0.88 G 1 w
+52 654 m 543 654 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 641 Tm (react-leaflet) Tj ET
+BT 1 0 0 1 177 641 Tm (4.2) Tj ET
+BT 1 0 0 1 322 641 Tm (Integración de Leaflet en) Tj ET
+BT 1 0 0 1 322 629 Tm (componentes React) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 614 Tm (5.2 Organización del código cliente) Tj ET
+0.93 0.95 0.99 rg
+52 573 491 20 re f
+0 g
+0.88 G 1 w
+52 573 m 543 573 l S
+0 G
+0.88 G 1 w
+52 593 m 543 593 l S
+0 G
+BT /F2 9 Tf ET
+BT 1 0 0 1 52 580 Tm (Carpeta / archivo) Tj ET
+BT 1 0 0 1 202 580 Tm (Contenido) Tj ET
+0.88 G 1 w
+52 539 m 543 539 l S
+0 G
+0.88 G 1 w
+52 571 m 543 571 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 558 Tm (`src/pages/`) Tj ET
+BT 1 0 0 1 202 558 Tm (Pantallas: Login, Estudiante, Docente,) Tj ET
+BT 1 0 0 1 202 546 Tm (Operador, Historial, Inicio) Tj ET
+0.88 G 1 w
+52 505 m 543 505 l S
+0 G
+0.88 G 1 w
+52 537 m 543 537 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 524 Tm (`src/components/`) Tj ET
+BT 1 0 0 1 202 524 Tm (Mapas, evidencia fotográfica, monitoreo,) Tj ET
+BT 1 0 0 1 202 512 Tm (menú lateral) Tj ET
+0.88 G 1 w
+52 471 m 543 471 l S
+0 G
+0.88 G 1 w
+52 503 m 543 503 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 490 Tm (`src/hooks/`) Tj ET
+BT 1 0 0 1 202 490 Tm (Lógica reutilizable \(posición del dron,) Tj ET
+BT 1 0 0 1 202 478 Tm (alertas, datos del operador\)) Tj ET
+0.88 G 1 w
+52 449 m 543 449 l S
+0 G
+0.88 G 1 w
+52 469 m 543 469 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 456 Tm (`src/context/AuthContext.jsx`) Tj ET
+BT 1 0 0 1 202 456 Tm (Estado de sesión del usuario autenticado) Tj ET
+0.88 G 1 w
+52 427 m 543 427 l S
+0 G
+0.88 G 1 w
+52 447 m 543 447 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 434 Tm (`src/api.js`) Tj ET
+BT 1 0 0 1 202 434 Tm (Cliente HTTP hacia la API REST) Tj ET
+0.88 G 1 w
+52 393 m 543 393 l S
+0 G
+0.88 G 1 w
+52 425 m 543 425 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 412 Tm (`public/images/`) Tj ET
+BT 1 0 0 1 202 412 Tm (Recursos estáticos \(imagen del dron en el) Tj ET
+BT 1 0 0 1 202 400 Tm (dashboard\)) Tj ET
+0.82 G 1 w
+52 385 m 543 385 l S
+0 G
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 367 Tm (6. Backend \(servidor API\)) Tj ET
+0.93 0.95 0.99 rg
+52 323 491 20 re f
+0 g
+0.88 G 1 w
+52 323 m 543 323 l S
+0 G
+0.88 G 1 w
+52 343 m 543 343 l S
+0 G
+BT /F2 9 Tf ET
+BT 1 0 0 1 52 330 Tm (Tecnología) Tj ET
+BT 1 0 0 1 109 330 Tm (Versión) Tj ET
+BT 1 0 0 1 156 330 Tm (Descripción) Tj ET
+0.88 G 1 w
+52 301 m 543 301 l S
+0 G
+0.88 G 1 w
+52 321 m 543 321 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 308 Tm (Node.js) Tj ET
+BT 1 0 0 1 109 308 Tm (?) Tj ET
+BT 1 0 0 1 156 308 Tm (Entorno de ejecución del servidor) Tj ET
+0.88 G 1 w
+52 279 m 543 279 l S
+0 G
+0.88 G 1 w
+52 299 m 543 299 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 286 Tm (Express) Tj ET
+BT 1 0 0 1 109 286 Tm (4.21) Tj ET
+BT 1 0 0 1 156 286 Tm (Framework HTTP y definición de rutas REST) Tj ET
+0.88 G 1 w
+52 245 m 543 245 l S
+0 G
+0.88 G 1 w
+52 277 m 543 277 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 264 Tm (Mongoose) Tj ET
+BT 1 0 0 1 109 264 Tm (8.8) Tj ET
+BT 1 0 0 1 156 264 Tm (ODM para modelar y consultar documentos en) Tj ET
+BT 1 0 0 1 156 252 Tm (MongoDB) Tj ET
+0.88 G 1 w
+52 211 m 543 211 l S
+0 G
+0.88 G 1 w
+52 243 m 543 243 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 230 Tm (cors) Tj ET
+BT 1 0 0 1 109 230 Tm (2.8) Tj ET
+BT 1 0 0 1 156 230 Tm (Permite peticiones del navegador desde) Tj ET
+BT 1 0 0 1 156 218 Tm (otro origen/puerto) Tj ET
+0.88 G 1 w
+52 189 m 543 189 l S
+0 G
+0.88 G 1 w
+52 209 m 543 209 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 196 Tm (dotenv) Tj ET
+BT 1 0 0 1 109 196 Tm (16.4) Tj ET
+BT 1 0 0 1 156 196 Tm (Carga de variables desde `server/.env`) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 181 Tm (6.1 Módulos principales de la API) Tj ET
+0.93 0.95 0.99 rg
+52 140 491 20 re f
+0 g
+0.88 G 1 w
+52 140 m 543 140 l S
+0 G
+0.88 G 1 w
+52 160 m 543 160 l S
+0 G
+BT /F2 9 Tf ET
+BT 1 0 0 1 52 147 Tm (Módulo) Tj ET
+BT 1 0 0 1 123 147 Tm (Ruta base) Tj ET
+BT 1 0 0 1 209 147 Tm (Responsabilidad) Tj ET
+0.88 G 1 w
+52 106 m 543 106 l S
+0 G
+0.88 G 1 w
+52 138 m 543 138 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 125 Tm (Autenticación) Tj ET
+BT 1 0 0 1 123 125 Tm (`/api/auth`) Tj ET
+BT 1 0 0 1 209 125 Tm (Login, registro, sesiones, cierre de) Tj ET
+BT 1 0 0 1 209 113 Tm (sesión) Tj ET
+0.88 G 1 w
+52 72 m 543 72 l S
+0 G
+0.88 G 1 w
+52 104 m 543 104 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 91 Tm (Envíos) Tj ET
+BT 1 0 0 1 123 91 Tm (`/api/shipments`) Tj ET
+BT 1 0 0 1 209 91 Tm (CRUD, estados, ruta, fotos, rechazo,) Tj ET
+BT 1 0 0 1 209 79 Tm (entrega) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 5541 >>
+stream
+0.88 G 1 w
+52 770 m 543 770 l S
+0 G
+0.88 G 1 w
+52 790 m 543 790 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 777 Tm (Estaciones) Tj ET
+BT 1 0 0 1 123 777 Tm (`/api/stations`) Tj ET
+BT 1 0 0 1 209 777 Tm (Puntos del campus \(origen / destino\)) Tj ET
+0.88 G 1 w
+52 748 m 543 748 l S
+0 G
+0.88 G 1 w
+52 768 m 543 768 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 755 Tm (Drones) Tj ET
+BT 1 0 0 1 123 755 Tm (`/api/drones`) Tj ET
+BT 1 0 0 1 209 755 Tm (Flota, batería, asignación a envíos) Tj ET
+0.88 G 1 w
+52 726 m 543 726 l S
+0 G
+0.88 G 1 w
+52 746 m 543 746 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 733 Tm (Incidencias) Tj ET
+BT 1 0 0 1 123 733 Tm (`/api/incidents`) Tj ET
+BT 1 0 0 1 209 733 Tm (Avisos y reportes operativos) Tj ET
+0.88 G 1 w
+52 704 m 543 704 l S
+0 G
+0.88 G 1 w
+52 724 m 543 724 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 711 Tm (Usuarios) Tj ET
+BT 1 0 0 1 123 711 Tm (`/api/users`) Tj ET
+BT 1 0 0 1 209 711 Tm (Administración de cuentas y roles) Tj ET
+BT /F2 12 Tf ET
+BT 1 0 0 1 52 696 Tm (6.2 Modelos de datos \(Mongoose\)) Tj ET
+0.93 0.95 0.99 rg
+52 655 491 20 re f
+0 g
+0.88 G 1 w
+52 655 m 543 655 l S
+0 G
+0.88 G 1 w
+52 675 m 543 675 l S
+0 G
+BT /F2 9 Tf ET
+BT 1 0 0 1 52 662 Tm (Modelo) Tj ET
+BT 1 0 0 1 123 662 Tm (Información que almacena) Tj ET
+0.88 G 1 w
+52 633 m 543 633 l S
+0 G
+0.88 G 1 w
+52 653 m 543 653 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 640 Tm (User) Tj ET
+BT 1 0 0 1 123 640 Tm (Cuentas, roles, credenciales) Tj ET
+0.88 G 1 w
+52 611 m 543 611 l S
+0 G
+0.88 G 1 w
+52 631 m 543 631 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 618 Tm (Session) Tj ET
+BT 1 0 0 1 123 618 Tm (Tokens de sesión activos) Tj ET
+0.88 G 1 w
+52 589 m 543 589 l S
+0 G
+0.88 G 1 w
+52 609 m 543 609 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 596 Tm (Shipment) Tj ET
+BT 1 0 0 1 123 596 Tm (Envíos, estados, fotos, simulación de ruta) Tj ET
+0.88 G 1 w
+52 567 m 543 567 l S
+0 G
+0.88 G 1 w
+52 587 m 543 587 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 574 Tm (Drone) Tj ET
+BT 1 0 0 1 123 574 Tm (Estado, batería, carga, envío asignado) Tj ET
+0.88 G 1 w
+52 545 m 543 545 l S
+0 G
+0.88 G 1 w
+52 565 m 543 565 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 552 Tm (Incident) Tj ET
+BT 1 0 0 1 123 552 Tm (Título, detalle, envío relacionado) Tj ET
+0.88 G 1 w
+52 523 m 543 523 l S
+0 G
+0.88 G 1 w
+52 543 m 543 543 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 530 Tm (StationConfig) Tj ET
+BT 1 0 0 1 123 530 Tm (Configuración de estaciones del campus) Tj ET
+0.82 G 1 w
+52 515 m 543 515 l S
+0 G
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 497 Tm (7. Base de datos y persistencia) Tj ET
+0.93 0.95 0.99 rg
+52 453 491 20 re f
+0 g
+0.88 G 1 w
+52 453 m 543 453 l S
+0 G
+0.88 G 1 w
+52 473 m 543 473 l S
+0 G
+BT /F2 9 Tf ET
+BT 1 0 0 1 52 460 Tm (Herramienta) Tj ET
+BT 1 0 0 1 177 460 Tm (Uso) Tj ET
+0.88 G 1 w
+52 419 m 543 419 l S
+0 G
+0.88 G 1 w
+52 451 m 543 451 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 438 Tm (MongoDB) Tj ET
+BT 1 0 0 1 177 438 Tm (Base de datos NoSQL orientada a documentos) Tj ET
+BT 1 0 0 1 177 426 Tm (JSON) Tj ET
+0.88 G 1 w
+52 385 m 543 385 l S
+0 G
+0.88 G 1 w
+52 417 m 543 417 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 404 Tm (MongoDB Atlas) Tj ET
+BT 1 0 0 1 177 404 Tm (Opción en la nube \(`mongodb+srv://`\) para) Tj ET
+BT 1 0 0 1 177 392 Tm (despliegue remoto) Tj ET
+0.88 G 1 w
+52 351 m 543 351 l S
+0 G
+0.88 G 1 w
+52 383 m 543 383 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 370 Tm (MongoDB local \(Docker\)) Tj ET
+BT 1 0 0 1 177 370 Tm (Desarrollo sin depender de internet) Tj ET
+BT 1 0 0 1 177 358 Tm (\(`127.0.0.1:27017`\)) Tj ET
+0.88 G 1 w
+52 317 m 543 317 l S
+0 G
+0.88 G 1 w
+52 349 m 543 349 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 336 Tm (`scripts/prep-mongo.mjs`) Tj ET
+BT 1 0 0 1 177 336 Tm (Verificación automática de Mongo antes de) Tj ET
+BT 1 0 0 1 177 324 Tm (iniciar) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 309 Tm (Colecciones principales: usuarios, envíos, drones, incidencias, sesiones y configuración de) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 294 Tm (estaciones.) Tj ET
+0.82 G 1 w
+52 279 m 543 279 l S
+0 G
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 261 Tm (8. Integraciones y servicios externos) Tj ET
+0.93 0.95 0.99 rg
+52 217 491 20 re f
+0 g
+0.88 G 1 w
+52 217 m 543 217 l S
+0 G
+0.88 G 1 w
+52 237 m 543 237 l S
+0 G
+BT /F2 9 Tf ET
+BT 1 0 0 1 52 224 Tm (Servicio) Tj ET
+BT 1 0 0 1 153 224 Tm (Proveedor) Tj ET
+BT 1 0 0 1 224 224 Tm (Uso en el sistema) Tj ET
+0.88 G 1 w
+52 195 m 543 195 l S
+0 G
+0.88 G 1 w
+52 215 m 543 215 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 202 Tm (Maps JavaScript API) Tj ET
+BT 1 0 0 1 153 202 Tm (Google) Tj ET
+BT 1 0 0 1 224 202 Tm (Mapa interactivo del campus) Tj ET
+0.88 G 1 w
+52 173 m 543 173 l S
+0 G
+0.88 G 1 w
+52 193 m 543 193 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 180 Tm (Directions API) Tj ET
+BT 1 0 0 1 153 180 Tm (Google) Tj ET
+BT 1 0 0 1 224 180 Tm (Ruta por calles entre estaciones) Tj ET
+0.88 G 1 w
+52 151 m 543 151 l S
+0 G
+0.88 G 1 w
+52 171 m 543 171 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 158 Tm (Street View) Tj ET
+BT 1 0 0 1 153 158 Tm (Google) Tj ET
+BT 1 0 0 1 224 158 Tm (Vista a nivel calle en origen y destino) Tj ET
+0.88 G 1 w
+52 129 m 543 129 l S
+0 G
+0.88 G 1 w
+52 149 m 543 149 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 136 Tm (OpenStreetMap) Tj ET
+BT 1 0 0 1 153 136 Tm (Comunidad OSM) Tj ET
+BT 1 0 0 1 224 136 Tm (Mapa de respaldo vía Leaflet) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 121 Tm (La clave de Google se configura en `client/.env` como `VITE_GOOGLE_MAPS_API_KEY`. En) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 106 Tm (desarrollo, Vite expone variables con prefijo `VITE_` al frontend.) Tj ET
+0.82 G 1 w
+52 91 m 543 91 l S
+0 G
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 73 Tm (9. Funcionalidades técnicas destacadas) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 5410 >>
+stream
+0.93 0.95 0.99 rg
+52 770 491 20 re f
+0 g
+0.88 G 1 w
+52 770 m 543 770 l S
+0 G
+0.88 G 1 w
+52 790 m 543 790 l S
+0 G
+BT /F2 9 Tf ET
+BT 1 0 0 1 52 777 Tm (Funcionalidad) Tj ET
+BT 1 0 0 1 197 777 Tm (Implementación) Tj ET
+0.88 G 1 w
+52 736 m 543 736 l S
+0 G
+0.88 G 1 w
+52 768 m 543 768 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 755 Tm (Control por roles) Tj ET
+BT 1 0 0 1 197 755 Tm (Middleware de autenticación en Express;) Tj ET
+BT 1 0 0 1 197 743 Tm (rutas protegidas en React) Tj ET
+0.88 G 1 w
+52 702 m 543 702 l S
+0 G
+0.88 G 1 w
+52 734 m 543 734 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 721 Tm (Simulación del dron) Tj ET
+BT 1 0 0 1 197 721 Tm (Interpolación lineal de coordenadas) Tj ET
+BT 1 0 0 1 197 709 Tm (\(`simulation.js` + cliente\)) Tj ET
+0.88 G 1 w
+52 668 m 543 668 l S
+0 G
+0.88 G 1 w
+52 700 m 543 700 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 687 Tm (Evidencia fotográfica) Tj ET
+BT 1 0 0 1 197 687 Tm (Imágenes en Base64; almacenamiento en) Tj ET
+BT 1 0 0 1 197 675 Tm (`uploads/pickups` y `uploads/deliveries`) Tj ET
+0.88 G 1 w
+52 634 m 543 634 l S
+0 G
+0.88 G 1 w
+52 666 m 543 666 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 653 Tm (Actualización en tiempo real) Tj ET
+BT 1 0 0 1 197 653 Tm (Polling periódico desde React hacia) Tj ET
+BT 1 0 0 1 197 641 Tm (`/api/shipments/:id/drone-state`) Tj ET
+0.88 G 1 w
+52 600 m 543 600 l S
+0 G
+0.88 G 1 w
+52 632 m 543 632 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 619 Tm (Interfaz responsiva) Tj ET
+BT 1 0 0 1 197 619 Tm (CSS con media queries; menú lateral) Tj ET
+BT 1 0 0 1 197 607 Tm (colapsable en móvil) Tj ET
+0.88 G 1 w
+52 566 m 543 566 l S
+0 G
+0.88 G 1 w
+52 598 m 543 598 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 585 Tm (Proxy de desarrollo) Tj ET
+BT 1 0 0 1 197 585 Tm (Vite redirige `/api` y `/uploads` al) Tj ET
+BT 1 0 0 1 197 573 Tm (puerto 5002) Tj ET
+0.82 G 1 w
+52 558 m 543 558 l S
+0 G
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 540 Tm (10. Flujo operativo del operador \(referencia\)) Tj ET
+0.93 0.95 0.99 rg
+52 496 491 20 re f
+0 g
+0.88 G 1 w
+52 496 m 543 496 l S
+0 G
+0.88 G 1 w
+52 516 m 543 516 l S
+0 G
+BT /F2 9 Tf ET
+BT 1 0 0 1 52 503 Tm (Paso) Tj ET
+BT 1 0 0 1 99 503 Tm (Estado del envío) Tj ET
+BT 1 0 0 1 185 503 Tm (Acción del operador) Tj ET
+0.88 G 1 w
+52 462 m 543 462 l S
+0 G
+0.88 G 1 w
+52 494 m 543 494 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 481 Tm (1) Tj ET
+BT 1 0 0 1 99 481 Tm (solicitado) Tj ET
+BT 1 0 0 1 185 481 Tm (Tomar y subir foto de recogida en origen ?) Tj ET
+BT 1 0 0 1 185 469 Tm (preparado) Tj ET
+0.88 G 1 w
+52 428 m 543 428 l S
+0 G
+0.88 G 1 w
+52 460 m 543 460 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 447 Tm (2) Tj ET
+BT 1 0 0 1 99 447 Tm (preparado) Tj ET
+BT 1 0 0 1 185 447 Tm (Cargar paquete en dron y despegar ?) Tj ET
+BT 1 0 0 1 185 435 Tm (en_ruta) Tj ET
+0.88 G 1 w
+52 394 m 543 394 l S
+0 G
+0.88 G 1 w
+52 426 m 543 426 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 413 Tm (3) Tj ET
+BT 1 0 0 1 99 413 Tm (en_ruta) Tj ET
+BT 1 0 0 1 185 413 Tm (Monitorear mapa hasta destino \(>85 % de) Tj ET
+BT 1 0 0 1 185 401 Tm (ruta\)) Tj ET
+0.88 G 1 w
+52 372 m 543 372 l S
+0 G
+0.88 G 1 w
+52 392 m 543 392 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 379 Tm (4) Tj ET
+BT 1 0 0 1 99 379 Tm (en destino) Tj ET
+BT 1 0 0 1 185 379 Tm (Tomar foto de entrega ? entregado) Tj ET
+0.82 G 1 w
+52 364 m 543 364 l S
+0 G
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 346 Tm (11. Scripts del proyecto \(comandos útiles\)) Tj ET
+0.93 0.95 0.99 rg
+52 302 491 20 re f
+0 g
+0.88 G 1 w
+52 302 m 543 302 l S
+0 G
+0.88 G 1 w
+52 322 m 543 322 l S
+0 G
+BT /F2 9 Tf ET
+BT 1 0 0 1 52 309 Tm (Comando) Tj ET
+BT 1 0 0 1 192 309 Tm (Descripción) Tj ET
+0.88 G 1 w
+52 268 m 543 268 l S
+0 G
+0.88 G 1 w
+52 300 m 543 300 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 287 Tm (`npm run bootstrap`) Tj ET
+BT 1 0 0 1 192 287 Tm (Instala dependencias de raíz, servidor y) Tj ET
+BT 1 0 0 1 192 275 Tm (cliente) Tj ET
+0.88 G 1 w
+52 246 m 543 246 l S
+0 G
+0.88 G 1 w
+52 266 m 543 266 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 253 Tm (`npm run mongo:up`) Tj ET
+BT 1 0 0 1 192 253 Tm (Levanta MongoDB con Docker) Tj ET
+0.88 G 1 w
+52 224 m 543 224 l S
+0 G
+0.88 G 1 w
+52 244 m 543 244 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 231 Tm (`npm run dev`) Tj ET
+BT 1 0 0 1 192 231 Tm (Inicia API y web en paralelo) Tj ET
+0.88 G 1 w
+52 202 m 543 202 l S
+0 G
+0.88 G 1 w
+52 222 m 543 222 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 209 Tm (`npm run start:dev`) Tj ET
+BT 1 0 0 1 192 209 Tm (Prepara Mongo local y luego ejecuta `dev`) Tj ET
+0.88 G 1 w
+52 180 m 543 180 l S
+0 G
+0.88 G 1 w
+52 200 m 543 200 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 187 Tm (`npm run build` \(en client\)) Tj ET
+BT 1 0 0 1 192 187 Tm (Genera versión de producción del frontend) Tj ET
+0.82 G 1 w
+52 172 m 543 172 l S
+0 G
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 154 Tm (12. Documentación y entregables académicos) Tj ET
+0.93 0.95 0.99 rg
+52 110 491 20 re f
+0 g
+0.88 G 1 w
+52 110 m 543 110 l S
+0 G
+0.88 G 1 w
+52 130 m 543 130 l S
+0 G
+BT /F2 9 Tf ET
+BT 1 0 0 1 52 117 Tm (Recurso) Tj ET
+BT 1 0 0 1 251 117 Tm (Formato) Tj ET
+BT 1 0 0 1 293 117 Tm (Propósito) Tj ET
+0.88 G 1 w
+52 88 m 543 88 l S
+0 G
+0.88 G 1 w
+52 108 m 543 108 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 95 Tm (Proyecto_AeroLaguna_ITL.md) Tj ET
+BT 1 0 0 1 251 95 Tm (Markdown) Tj ET
+BT 1 0 0 1 293 95 Tm (Reporte integral del proyecto) Tj ET
+0.88 G 1 w
+52 66 m 543 66 l S
+0 G
+0.88 G 1 w
+52 86 m 543 86 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 73 Tm (Proyecto_AeroLaguna_ITL.pdf) Tj ET
+BT 1 0 0 1 251 73 Tm (PDF) Tj ET
+BT 1 0 0 1 293 73 Tm (Versión imprimible del reporte) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 2348 >>
+stream
+0.88 G 1 w
+52 770 m 543 770 l S
+0 G
+0.88 G 1 w
+52 790 m 543 790 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 777 Tm (Herramientas_Tecnologicas_AeroLaguna_ITL.md) Tj ET
+BT 1 0 0 1 251 777 Tm (Markdown) Tj ET
+BT 1 0 0 1 293 777 Tm (Este documento \(herramientas\)) Tj ET
+0.88 G 1 w
+52 736 m 543 736 l S
+0 G
+0.88 G 1 w
+52 768 m 543 768 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 755 Tm (build_project_pdf.py) Tj ET
+BT 1 0 0 1 251 755 Tm (Python) Tj ET
+BT 1 0 0 1 251 743 Tm (3) Tj ET
+BT 1 0 0 1 293 755 Tm (Generación de PDF desde) Tj ET
+BT 1 0 0 1 293 743 Tm (Markdown) Tj ET
+0.88 G 1 w
+52 702 m 543 702 l S
+0 G
+0.88 G 1 w
+52 734 m 543 734 l S
+0 G
+BT /F1 9 Tf ET
+BT 1 0 0 1 52 721 Tm (build_herramientas_pdf.py) Tj ET
+BT 1 0 0 1 251 721 Tm (Python) Tj ET
+BT 1 0 0 1 251 709 Tm (3) Tj ET
+BT 1 0 0 1 293 721 Tm (Generación de este PDF con) Tj ET
+BT 1 0 0 1 293 709 Tm (tablas) Tj ET
+0.82 G 1 w
+52 694 m 543 694 l S
+0 G
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 676 Tm (13. Nota sobre la carpeta `backend/`) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 652 Tm (En el repositorio existe una carpeta `backend/` con una estructura anterior del servidor. La) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 637 Tm (versión activa y mantenida del sistema es `server/` + `client/`, que es la que se ejecuta) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 622 Tm (con `npm run dev` desde la raíz del proyecto.) Tj ET
+0.82 G 1 w
+52 607 m 543 607 l S
+0 G
+BT /F2 14 Tf ET
+BT 1 0 0 1 52 589 Tm (14. Conclusión) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 565 Tm (El desarrollo de Aero-Laguna Drones integra un stack web moderno y ampliamente documentado:) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 550 Tm (React y Vite en el frontend, Node.js y Express en el backend, MongoDB como base de datos,) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 535 Tm (Docker para entorno local, y Google Maps Platform para la capa geoespacial. Esta combinación) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 520 Tm (permitió construir un prototipo funcional, escalable en diseño y adecuado para demostrar un) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 505 Tm (proceso logístico institucional con simulación de drones en el campus del Instituto) Tj ET
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 490 Tm (Tecnológico de La Laguna.) Tj ET
+0.82 G 1 w
+52 475 m 543 475 l S
+0 G
+BT /F1 11 Tf ET
+BT 1 0 0 1 52 457 Tm (*Documento generado para fines académicos ? Sistema Aero-Laguna Drones, ITL.*) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000155 00000 n 
+0000000252 00000 n 
+0000000354 00000 n 
+0000005268 00000 n 
+0000005404 00000 n 
+0000010650 00000 n 
+0000010786 00000 n 
+0000016303 00000 n 
+0000016440 00000 n 
+0000022034 00000 n 
+0000022172 00000 n 
+0000027635 00000 n 
+0000027773 00000 n 
+0000030174 00000 n 
+trailer
+<< /Size 17 /Root 1 0 R >>
+startxref
+30312
+%%EOF

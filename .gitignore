@@ -1,0 +1,33 @@
+# Dependencias
+node_modules/
+**/node_modules/
+
+# Build
+dist/
+client/dist/
+
+# Secretos y entorno local
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.local
+client/.env
+server/.env
+
+# Subidas locales (fotos de envíos)
+server/uploads/
+
+# Logs y sistema
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.cursor/
+.vscode/
+*.swp
+
+# Archivos personales / pesados (no necesarios en el repo)
+*.mp4
+*.mov

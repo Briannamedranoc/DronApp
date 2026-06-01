@@ -1,0 +1,75 @@
+.ui-icon {
+  display: block;
+  flex-shrink: 0;
+}
+
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  padding: 0.4rem !important;
+}
+
+.btn-icon .ui-icon {
+  margin: 0;
+}
+
+.timeline-drone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.25);
+}
+
+.timeline-drone .ui-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.delivery-toast-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  margin: 0 auto 0.5rem;
+  border-radius: 50%;
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--accent);
+}
+
+.delivery-toast-icon .ui-icon {
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+.sidebar-nav__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.sidebar-nav__icon .ui-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.app-menu-btn {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4rem 0.55rem !important;
+}
+
+.app-menu-btn .ui-icon {
+  margin: 0;
+}

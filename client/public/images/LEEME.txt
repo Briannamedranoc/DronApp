@@ -1,0 +1,13 @@
+Coloca aquí tu imagen del dron (JPG o PNG).
+
+Nombre del archivo (obligatorio):
+  drone-hero.jpg
+
+Ruta completa en tu Mac:
+  DronApp/client/public/images/drone-hero.jpg
+
+En el navegador se verá como:
+  http://localhost:5173/images/drone-hero.jpg
+
+Si tu archivo tiene otro nombre, renómbralo a drone-hero.jpg
+o cambia DRONE_HERO_SRC en client/src/pages/UserDashboard.jsx
